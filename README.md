@@ -29,6 +29,7 @@ MidiCrypt is a lightweight, standalone Windows desktop utility that protects Sta
 4. **Scramble & Watermark:**
    * Enter up to 200 characters of ownership text in **Hidden Attributes**.
    * Click **Crypt & Save As...** to generate the scrambled `<filename>_crypted.mid` file.
+5. **For more details on how to use the program refer to the included user manual with the download**
 
 ## ⚠️ Limitations & Notes
 
